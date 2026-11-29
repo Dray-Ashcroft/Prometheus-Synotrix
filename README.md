@@ -54,7 +54,7 @@ Built for classroom smart panels and phones.
     </td>
     <td width="25%" align="center">
       <img src="assets/screenshots/02-joints-3d.png" alt="Hinge joint in 3D" width="100%">
-      <br><sub><b>2 · Rigged 3D Joints</b></sub>
+      <br><sub><b>2 · 3D Joints</b></sub>
     </td>
     <td width="25%" align="center">
       <img src="assets/screenshots/03-inspect-mode.png" alt="Pivot joint in inspect mode" width="100%">
@@ -73,21 +73,22 @@ Built for classroom smart panels and phones.
   <tr>
     <td width="50%" align="center">
       <img src="assets/screenshots/05-ball-and-socket.png" alt="Ball-and-socket hip joint with description" width="100%">
-      <br><sub><b>5 · Ball-and-Socket Joint (Hip)</b></sub>
+      <br><sub><b>5 · Ball-and-Socket Joint
+      </b></sub>
     </td>
     <td width="50%" align="center">
       <img src="assets/screenshots/06-inspect-structures.png" alt="Acetabular labrum named in inspect mode" width="100%">
-      <br><sub><b>6 · Name Any Structure</b></sub>
+      <br><sub><b>6 · Naming Structures</b></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
       <img src="assets/screenshots/07-regions-hindi.png" alt="Skeleton regions with Hindi names" width="100%">
-      <br><sub><b>7 · Regions and Hindi Names</b></sub>
+      <br><sub><b>7 · Regional Names</b></sub>
     </td>
     <td width="50%" align="center">
       <img src="assets/screenshots/08-bone-quiz.png" alt="Find-the-bone quiz" width="100%">
-      <br><sub><b>8 · Find-the-Bone Quiz</b></sub>
+      <br><sub><b>8 · Quiz mode </b></sub>
     </td>
   </tr>
 </table>
